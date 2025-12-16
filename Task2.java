@@ -3,7 +3,7 @@ package com.ADJAVA;
 import java.sql.*;
 
 public class Task2 {
-    public static void main(String[] args) throws SQLException, ClassNotFoundException {
+    public static void main(String[] args) {
         String URL = "jdbc:oracle:thin:@localhost:1522:xe";
         String USER = "system";
         String PASS = "system";
@@ -34,4 +34,5 @@ public class Task2 {
         }
 
     }
+
 }
